@@ -1,0 +1,25 @@
+"Win a trip to Paris! Text WIN to 12345 to enter the contest."
+
+"You have been selected to receive a free iPhone. Call 1-800-123-4567 now!"
+
+"URGENT! Your account will be suspended unless you verify your details at http://bit.ly/secure-login."
+
+"Congratulations! Your number has been selected to win a lottery of $1,000,000!"
+
+"This is your last chance to upgrade your credit score. Click here to start!"
+
+"Claim your free vacation to Hawaii! Call 1-888-TRAVEL today to redeem."
+
+
+
+"Can you send me the address for the meeting location? Thanks."
+
+"Hey, are we still meeting for coffee tomorrow at 3 PM?"
+
+"Please find the attached document for the project. Let me know your feedback."
+
+"Can you send me the notes from today’s class when you get a chance?"
+
+"Thanks for your email. I’ll get back to you with updates by tomorrow."
+
+"The restaurant reservation for 7 PM is confirmed. Looking forward to seeing you."

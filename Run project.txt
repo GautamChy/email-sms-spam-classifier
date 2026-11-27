@@ -1,0 +1,11 @@
+
+# Install nltk
+pip install nltk
+
+# Activate conda
+conda actovate data_science
+
+# To run
+streamlit run apps.py
+
+# This project run on base(python 3.13.5)
